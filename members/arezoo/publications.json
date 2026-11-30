@@ -3,7 +3,7 @@
   "author_ids": [
     "31269320"
   ],
-  "updated_at": 1795443480,
+  "updated_at": 1796051264,
   "publications": [
     {
       "paperId": "0a3db07ae12cef477f66bda89467302b819861cd",
@@ -120,7 +120,7 @@
         "N. Doiron-Leyraud",
         "L. Taillefer"
       ],
-      "oa_pdf": "http://link.aps.org/pdf/10.1103/PhysRevX.7.031042",
+      "oa_pdf": "https://link.aps.org/pdf/10.1103/PhysRevX.7.031042",
       "arxivId": "1704.03829"
     },
     {
@@ -143,7 +143,7 @@
         "N. Doiron-Leyraud",
         "L. Taillefer"
       ],
-      "oa_pdf": "http://link.aps.org/pdf/10.1103/PhysRevB.95.224517",
+      "oa_pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.95.224517",
       "arxivId": "1607.05693"
     },
     {
@@ -195,7 +195,7 @@
         "N. Doiron-Leyraud",
         "L. Taillefer"
       ],
-      "oa_pdf": "http://link.aps.org/pdf/10.1103/PhysRevX.6.021004",
+      "oa_pdf": "https://link.aps.org/pdf/10.1103/PhysRevX.6.021004",
       "arxivId": "1512.00292"
     }
   ]
