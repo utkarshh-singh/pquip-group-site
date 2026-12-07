@@ -3,7 +3,7 @@
   "author_ids": [
     "2282138806"
   ],
-  "updated_at": 1796051261,
+  "updated_at": 1796655486,
   "publications": [
     {
       "paperId": "ee5be586c7a08e235e340da35675b27c7bb54e60",
@@ -30,6 +30,29 @@
       ],
       "oa_pdf": "",
       "arxivId": "2604.19151"
+    },
+    {
+      "paperId": "a0003e3ff92f8574c76006e20f67e87377a181ed",
+      "title": "Monsoon: Scalable Spontaneous Speech Collection for Low-Resource ASR in 50 Languages",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "doi": "10.48550/arXiv.2610.26776",
+      "url": "https://doi.org/10.48550/arXiv.2610.26776",
+      "authors": [
+        "Shobhit Banga",
+        "Manas Dhir",
+        "Aaditya Pareek",
+        "Amritansh Walecha",
+        "Bhaskar Singh",
+        "Hanuman Sidh",
+        "Manmeet Kaur",
+        "Sagar Jain",
+        "Supriya Paul",
+        "Vansh Chhabra",
+        "Utkarsh Singh"
+      ],
+      "oa_pdf": "",
+      "arxivId": null
     },
     {
       "paperId": "f08be1645d24906265d8cb805b58b03ab4fa9dbf",
