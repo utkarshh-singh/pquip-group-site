@@ -4491,6 +4491,30 @@
       "Quantum Simulation": 3.1300136470235884e-05
     }
   },
+  "S2:a0003e3ff92f8574c76006e20f67e87377a181ed": {
+    "title": "Monsoon: Scalable Spontaneous Speech Collection for Low-Resource ASR in 50 Languages",
+    "categories": [
+      "Machine Learning"
+    ],
+    "doi": "10.48550/arxiv.2610.26776",
+    "url": "https://doi.org/10.48550/arXiv.2610.26776",
+    "venue": "arXiv.org",
+    "year": 2026,
+    "source": "ai",
+    "scores": {
+      "Machine Learning": 0.8700537085533142,
+      "Quantum Communication": 0.13328459858894348,
+      "Quantum Information": 0.05028943002223968,
+      "Quantum Computing": 0.007841987535357475,
+      "Other": 0.005148563999682665,
+      "Quantum Light–Matter Interaction": 0.0028150605503469706,
+      "Photonics": -0.06944718001643196,
+      "Quantum Nonlinear Optics": 0.00045525963651016355,
+      "Quantum Simulation": 0.0002927409950643778,
+      "Ultrafast Quantum Photonics": 0.00018426307360641658,
+      "Photonic QIP": 0.00011639139847829938
+    }
+  },
   "S2:f08be1645d24906265d8cb805b58b03ab4fa9dbf": {
     "title": "Can Reasoning Models Detect Changes to their Chains of Thought?",
     "categories": [
